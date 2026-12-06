@@ -38,6 +38,25 @@ MB Contact Form omogućava prilagođavanje kontakt forme kroz Magento administra
 - **Magento:** potvrđeno na Magento 2.4.7-p3. Composer ne ograničava Magento pakete na određenu verziju; druge verzije nisu potvrđene ovim staging testom.
 - **Teme:** podrška za Hyvä, Luma i Breeze Evolution. Staging provera na Hyvä okruženju navedena je ispod; na Breeze Evolution temi potvrđeni su slanje kontakt forme i uspešna isporuka mejla.
 
+### Kompatibilnost i testovi u MB_ContactForm
+
+Na grani `main` repozitorijuma MB_ContactForm Composer manifesti navode verziju **1.2.5** i dozvoljavaju PHP **8.1–8.6**. Za Magento 2.4.9 staging provera koristi PHP **8.5.4**. PHP 8.6 obuhvaćen je izdvojenim proverama modula. [README za MB_ContactForm](https://github.com/marvikonvic/MB_ContactForm/blob/main/README.md#kompatibilnost)
+
+| Magento serija | PHP verzije za `main` | Potvrđene provere modula |
+| --- | --- | --- |
+| 2.4.4 | 8.1.x | Originalne 2.4.4 klase + PHP 8.1.34: 67 testova / 198 provera |
+| 2.4.5 | 8.1.x | Originalne 2.4.5 klase + PHP 8.1.34: 67 testova / 198 provera |
+| 2.4.6 | 8.1.x, 8.2.x | Originalne 2.4.6 klase + PHP 8.1.34 i 8.2.33: po 67 testova / 198 provera |
+| 2.4.7 | 8.2.x, 8.3.x | Staging: 2.4.7-p3 + PHP 8.3.33; izolovano: 2.4.7-p8 + PHP 8.2.33 |
+| 2.4.8, uključujući 2.4.8-p5 | 8.3.x, 8.4.x | Originalne 2.4.8-p5 klase + PHP 8.4.27: 67 testova / 333 provere |
+| 2.4.9 | 8.5.x | Staging: 2.4.9 + PHP 8.5.4 |
+
+Staging tabela u MB_ContactForm za Magento **2.4.7-p3** i PHP **8.3.33** navodi modul **1.2.4** i Hyvä Theme Module **1.5.5**. Dodatna staging kombinacija je **Magento 2.4.9 sa PHP 8.5.4**. [Staging okruženja u MB_ContactForm](https://github.com/marvikonvic/MB_ContactForm/blob/main/README.md#testirano-na-staging-okruženju)
+
+- [Detalji izdvojenih Magento i PHP provera](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/magento-php-compatibility.md#srpski)
+- [Rezultati funkcionalnih i osnovnih bezbednosnih testova](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/functional-security-test-results.md#srpski)
+- [Dodatne QA provere od 10. septembra 2026.](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/qa-checks-2026-09-10.md#srpski)
+
 ### Testirano na staging okruženju
 
 | Komponenta | Verzija |
@@ -370,6 +389,25 @@ MB Contact Form lets you customize the contact form through Magento Admin withou
 - **PHP:** 8.1.x, 8.2.x, 8.3.x, and 8.4.x according to the module's `composer.json` requirements. The selected PHP version must also be supported by the installed Magento version.
 - **Magento:** verified on Magento 2.4.7-p3. Composer does not restrict Magento packages to a specific version; other versions have not been confirmed by this staging test.
 - **Themes:** Hyvä, Luma, and Breeze Evolution support. Hyvä staging verification is documented below; contact form submission and successful email delivery have also been confirmed on Breeze Evolution.
+
+### MB_ContactForm compatibility and testing
+
+The Composer manifests on MB_ContactForm `main` declare version **1.2.5** and allow PHP **8.1–8.6**. The Magento 2.4.9 staging check uses PHP **8.5.4**. PHP 8.6 is covered by isolated module checks. [MB_ContactForm README](https://github.com/marvikonvic/MB_ContactForm/blob/main/README.md#compatibility)
+
+| Magento release line | PHP versions for `main` | Verified module checks |
+| --- | --- | --- |
+| 2.4.4 | 8.1.x | Original 2.4.4 classes + PHP 8.1.34: 67 tests / 198 assertions |
+| 2.4.5 | 8.1.x | Original 2.4.5 classes + PHP 8.1.34: 67 tests / 198 assertions |
+| 2.4.6 | 8.1.x, 8.2.x | Original 2.4.6 classes + PHP 8.1.34 and 8.2.33: 67 tests / 198 assertions each |
+| 2.4.7 | 8.2.x, 8.3.x | Staging: 2.4.7-p3 + PHP 8.3.33; isolated: 2.4.7-p8 + PHP 8.2.33 |
+| 2.4.8, including 2.4.8-p5 | 8.3.x, 8.4.x | Original 2.4.8-p5 classes + PHP 8.4.27: 67 tests / 333 assertions |
+| 2.4.9 | 8.5.x | Staging: 2.4.9 + PHP 8.5.4 |
+
+The MB_ContactForm staging table for Magento **2.4.7-p3** and PHP **8.3.33** lists module version **1.2.4** and Hyvä Theme Module **1.5.5**. The additional staging combination is **Magento 2.4.9 with PHP 8.5.4**. [MB_ContactForm staging environments](https://github.com/marvikonvic/MB_ContactForm/blob/main/README.md#tested-staging-environment)
+
+- [Details of isolated Magento and PHP checks](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/magento-php-compatibility.md#english)
+- [Functional and basic security test results](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/functional-security-test-results.md#english)
+- [Additional QA checks from September 10, 2026](https://github.com/marvikonvic/MB_ContactForm/blob/main/docs/qa-checks-2026-09-10.md#english)
 
 ### Tested staging environment
 
