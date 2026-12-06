@@ -34,7 +34,7 @@ MB Contact Form omogućava prilagođavanje kontakt forme kroz Magento administra
 
 ## Kompatibilnost
 
-- **PHP:** 8.1.x, 8.2.x, 8.3.x, 8.4.x i 8.6.x. PHP 8.6.x obuhvaćen je izdvojenim proverama u MB_ContactForm. Composer manifesti ovog repozitorijuma trenutno dozvoljavaju PHP 8.1–8.4.
+- **PHP:** Composer manifesti dozvoljavaju PHP 8.1.x, 8.2.x, 8.3.x, 8.4.x, 8.5.x i 8.6.x. PHP 8.6.x obuhvaćen je izdvojenim proverama u MB_ContactForm. Izabrana verzija PHP-a mora odgovarati instaliranoj Magento verziji.
 - **Magento:** potvrđeno na Magento 2.4.7-p3 i Magento 2.4.9.
 - **Teme:** podrška za Hyvä, Luma i Breeze Evolution. Staging provera na Hyvä okruženju navedena je ispod; na Breeze Evolution temi potvrđeni su slanje kontakt forme i uspešna isporuka mejla.
 
@@ -386,7 +386,7 @@ MB Contact Form lets you customize the contact form through Magento Admin withou
 
 ## Compatibility
 
-- **PHP:** 8.1.x, 8.2.x, 8.3.x, 8.4.x, and 8.6.x. PHP 8.6.x is covered by isolated MB_ContactForm checks. This repository's Composer manifests currently allow PHP 8.1–8.4.
+- **PHP:** The Composer manifests allow PHP 8.1.x, 8.2.x, 8.3.x, 8.4.x, 8.5.x, and 8.6.x. PHP 8.6.x is covered by isolated MB_ContactForm checks. Use a PHP version supported by the installed Magento version.
 - **Magento:** verified on Magento 2.4.7-p3 and Magento 2.4.9.
 - **Themes:** Hyvä, Luma, and Breeze Evolution support. Hyvä staging verification is documented below; contact form submission and successful email delivery have also been confirmed on Breeze Evolution.
 
